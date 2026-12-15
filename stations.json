@@ -600,21 +600,20 @@
       }
     },
     {
-      "id": "radio-yemba-dschang",
-      "name": "Radio Yemba",
-      "city": {
-        "id": "dschang",
-        "name": "Dschang",
-        "region": {
-          "id": "west",
-          "name": "Ouest",
-          "country": "CM"
-        }
-      }
-	  ,
-      "streamUrl": "https://stream.rds.radio/audio/rds.stream_aac/playlist.m3u8",
-      "isDemo": true
-    },
+  "id": "radio-yemba-dschang",
+  "name": "Radio Yemba",
+  "logoUrl": "https://ton-adresse/radio-yemba.jpg",
+  "streamUrl": "https://stream.rds.radio/audio/rds.stream_aac/playlist.m3u8",
+  "city": {
+    "id": "dschang",
+    "name": "Dschang",
+    "region": {
+      "id": "west",
+      "name": "Ouest",
+      "country": "CM"
+    }
+  }
+},
     {
       "id": "radio-ngiemboon-mbouda",
       "name": "Radio Ngiemboon",
