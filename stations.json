@@ -1,0 +1,928 @@
+{
+  "version": 1,
+  "stations": [
+    {
+      "id": "radio-aghem-wum",
+      "name": "Radio Aghem",
+      "city": {
+        "id": "wum",
+        "name": "Wum",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-weh-weh",
+      "name": "Radio Weh",
+      "city": {
+        "id": "weh",
+        "name": "Weh",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-isu-wum",
+      "name": "Radio Isu",
+      "city": {
+        "id": "wum",
+        "name": "Wum",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-fungom-zhoa",
+      "name": "Radio Fungom",
+      "city": {
+        "id": "zhoa",
+        "name": "Zhoa",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-oso-wum",
+      "name": "Radio Oso",
+      "city": {
+        "id": "wum",
+        "name": "Wum",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-zhoa-zhoa",
+      "name": "Radio Zhoa",
+      "city": {
+        "id": "zhoa",
+        "name": "Zhoa",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-kom-fundong",
+      "name": "Radio Kom",
+      "city": {
+        "id": "fundong",
+        "name": "Fundong",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-bum-fonfuka",
+      "name": "Radio Bum",
+      "city": {
+        "id": "fonfuka",
+        "name": "Fonfuka",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-babanki-babanki",
+      "name": "Radio Babanki",
+      "city": {
+        "id": "babanki",
+        "name": "Babanki",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-oku-elak-oku",
+      "name": "Radio Oku",
+      "city": {
+        "id": "elak-oku",
+        "name": "Elak-Oku",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-mmen-mmen",
+      "name": "Radio Mmen",
+      "city": {
+        "id": "mmen",
+        "name": "Mmen",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-kuk-kuk",
+      "name": "Radio Kuk",
+      "city": {
+        "id": "kuk",
+        "name": "Kuk",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-kung-kung",
+      "name": "Radio Kung",
+      "city": {
+        "id": "kung",
+        "name": "Kung",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-lamnso-kumbo",
+      "name": "Radio Lamnso'",
+      "city": {
+        "id": "kumbo",
+        "name": "Kumbo",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-bamunka-ndop",
+      "name": "Radio Bamunka",
+      "city": {
+        "id": "ndop",
+        "name": "Ndop",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-kenswei-nsei-ndu",
+      "name": "Radio Kenswei Nsei",
+      "city": {
+        "id": "ndu",
+        "name": "Ndu",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-vengo-vengo",
+      "name": "Radio Vengo",
+      "city": {
+        "id": "vengo",
+        "name": "Vengo",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-wushi-wushi",
+      "name": "Radio Wushi",
+      "city": {
+        "id": "wushi",
+        "name": "Wushi",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-laimbue-laimbue",
+      "name": "Radio Laimbue",
+      "city": {
+        "id": "laimbue",
+        "name": "Laimbue",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-bafut-bafut",
+      "name": "Radio Bafut",
+      "city": {
+        "id": "bafut",
+        "name": "Bafut",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-mankon-bamenda",
+      "name": "Radio Mankon",
+      "city": {
+        "id": "bamenda",
+        "name": "Bamenda",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-awing-awing",
+      "name": "Radio Awing",
+      "city": {
+        "id": "awing",
+        "name": "Awing",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-pinyin-pinyin",
+      "name": "Radio Pinyin",
+      "city": {
+        "id": "pinyin",
+        "name": "Pinyin",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-bambili-bambili",
+      "name": "Radio Bambili",
+      "city": {
+        "id": "bambili",
+        "name": "Bambili",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-bambui-bambui",
+      "name": "Radio Bambui",
+      "city": {
+        "id": "bambui",
+        "name": "Bambui",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-mendankwe-nkwen-bamenda",
+      "name": "Radio Mendankwe-Nkwen",
+      "city": {
+        "id": "bamenda",
+        "name": "Bamenda",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-mundum-bamenda",
+      "name": "Radio Mundum",
+      "city": {
+        "id": "bamenda",
+        "name": "Bamenda",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-ngemba-bamenda",
+      "name": "Radio Ngemba",
+      "city": {
+        "id": "bamenda",
+        "name": "Bamenda",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-limbum-nkambe",
+      "name": "Radio Limbum",
+      "city": {
+        "id": "nkambe",
+        "name": "Nkambe",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-mfumte-misaje",
+      "name": "Radio Mfumte",
+      "city": {
+        "id": "misaje",
+        "name": "Misaje",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-yamba-mbem",
+      "name": "Radio Yamba",
+      "city": {
+        "id": "mbem",
+        "name": "Mbem",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-dzodinka-ndu",
+      "name": "Radio Dzodinka",
+      "city": {
+        "id": "ndu",
+        "name": "Ndu",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-mbe-nkambe",
+      "name": "Radio Mbe'",
+      "city": {
+        "id": "nkambe",
+        "name": "Nkambe",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-kwaja-nkambe",
+      "name": "Radio Kwaja",
+      "city": {
+        "id": "nkambe",
+        "name": "Nkambe",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-ngwo-ngwo",
+      "name": "Radio Ngwo",
+      "city": {
+        "id": "ngwo",
+        "name": "Ngwo",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-ngoshie-ngoshie",
+      "name": "Radio Ngoshie",
+      "city": {
+        "id": "ngoshie",
+        "name": "Ngoshie",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-ngie-ngie",
+      "name": "Radio Ngie",
+      "city": {
+        "id": "ngie",
+        "name": "Ngie",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-meta-mbengwi",
+      "name": "Radio Meta'",
+      "city": {
+        "id": "mbengwi",
+        "name": "Mbengwi",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-mungaka-bali",
+      "name": "Radio Mungaka",
+      "city": {
+        "id": "bali",
+        "name": "Bali",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-menka-menka",
+      "name": "Radio Menka",
+      "city": {
+        "id": "menka",
+        "name": "Menka",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-busam-batibo",
+      "name": "Radio Busam",
+      "city": {
+        "id": "batibo",
+        "name": "Batibo",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-atong-widikum-menka",
+      "name": "Radio Atong",
+      "city": {
+        "id": "widikum-menka",
+        "name": "Widikum-Menka",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-njen-batibo",
+      "name": "Radio Njen",
+      "city": {
+        "id": "batibo",
+        "name": "Batibo",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-ambele-widikum-menka",
+      "name": "Radio Ambele",
+      "city": {
+        "id": "widikum-menka",
+        "name": "Widikum-Menka",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-ghomala-bafoussam",
+      "name": "Radio Ghomala'",
+      "city": {
+        "id": "bafoussam",
+        "name": "Bafoussam",
+        "region": {
+          "id": "west",
+          "name": "Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-fe-fe-bafang",
+      "name": "Radio Fe'fe'",
+      "city": {
+        "id": "bafang",
+        "name": "Bafang",
+        "region": {
+          "id": "west",
+          "name": "Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-yemba-dschang",
+      "name": "Radio Yemba",
+      "city": {
+        "id": "dschang",
+        "name": "Dschang",
+        "region": {
+          "id": "west",
+          "name": "Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-ngiemboon-mbouda",
+      "name": "Radio Ngiemboon",
+      "city": {
+        "id": "mbouda",
+        "name": "Mbouda",
+        "region": {
+          "id": "west",
+          "name": "Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-ngomba-batie",
+      "name": "Radio Ngomba",
+      "city": {
+        "id": "batie",
+        "name": "Batié",
+        "region": {
+          "id": "west",
+          "name": "Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-ngombale-babadjou",
+      "name": "Radio Ngombale",
+      "city": {
+        "id": "babadjou",
+        "name": "Babadjou",
+        "region": {
+          "id": "west",
+          "name": "Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-ngwe-fongo-tongo",
+      "name": "Radio Ngwe",
+      "city": {
+        "id": "fongo-tongo",
+        "name": "Fongo-Tongo",
+        "region": {
+          "id": "west",
+          "name": "Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-nda-nda-bazou",
+      "name": "Radio Nda'nda'",
+      "city": {
+        "id": "bazou",
+        "name": "Bazou",
+        "region": {
+          "id": "west",
+          "name": "Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-kwa-bangangte",
+      "name": "Radio Kwa'",
+      "city": {
+        "id": "bangangte",
+        "name": "Bangangté",
+        "region": {
+          "id": "west",
+          "name": "Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-mungaka-bafoussam",
+      "name": "Radio Mungaka",
+      "city": {
+        "id": "bafoussam",
+        "name": "Bafoussam",
+        "region": {
+          "id": "west",
+          "name": "Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-medumba-bangangte",
+      "name": "Radio Medumba",
+      "city": {
+        "id": "bangangte",
+        "name": "Bangangté",
+        "region": {
+          "id": "west",
+          "name": "Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-bamun-foumban",
+      "name": "Radio Bamun",
+      "city": {
+        "id": "foumban",
+        "name": "Foumban",
+        "region": {
+          "id": "west",
+          "name": "Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-bamenyam-bamenyam",
+      "name": "Radio Bamenyam",
+      "city": {
+        "id": "bamenyam",
+        "name": "Bamenyam",
+        "region": {
+          "id": "west",
+          "name": "Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-baba-baba",
+      "name": "Radio Baba",
+      "city": {
+        "id": "baba",
+        "name": "Baba",
+        "region": {
+          "id": "west",
+          "name": "Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-bafanji-bafanji",
+      "name": "Radio Bafanji",
+      "city": {
+        "id": "bafanji",
+        "name": "Bafanji",
+        "region": {
+          "id": "west",
+          "name": "Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-bamali-bamali",
+      "name": "Radio Bamali",
+      "city": {
+        "id": "bamali",
+        "name": "Bamali",
+        "region": {
+          "id": "west",
+          "name": "Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-bambalang-bambalang",
+      "name": "Radio Bambalang",
+      "city": {
+        "id": "bambalang",
+        "name": "Bambalang",
+        "region": {
+          "id": "west",
+          "name": "Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-bangolan-bangolan",
+      "name": "Radio Bangolan",
+      "city": {
+        "id": "bangolan",
+        "name": "Bangolan",
+        "region": {
+          "id": "west",
+          "name": "Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-mmem-bafumen",
+      "name": "Radio Mmem",
+      "city": {
+        "id": "bafumen",
+        "name": "Bafumen",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-akum-akum",
+      "name": "Radio Akum",
+      "city": {
+        "id": "akum",
+        "name": "Akum",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-bamukumbit-bamukumbit",
+      "name": "Radio Bamukumbit",
+      "city": {
+        "id": "bamukumbit",
+        "name": "Bamukumbit",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-beba-beba",
+      "name": "Radio Beba",
+      "city": {
+        "id": "beba",
+        "name": "Beba",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-mbo-nkambe",
+      "name": "Radio Mbo'",
+      "city": {
+        "id": "nkambe",
+        "name": "Nkambe",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-ndaktup-nkambe",
+      "name": "Radio Ndaktup",
+      "city": {
+        "id": "nkambe",
+        "name": "Nkambe",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-ncha-nkambe",
+      "name": "Radio Ncha",
+      "city": {
+        "id": "nkambe",
+        "name": "Nkambe",
+        "region": {
+          "id": "north-west",
+          "name": "Nord-Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-mundani-mundani",
+      "name": "Radio Mundani",
+      "city": {
+        "id": "mundani",
+        "name": "Mundani",
+        "region": {
+          "id": "west",
+          "name": "Ouest",
+          "country": "CM"
+        }
+      }
+    },
+    {
+      "id": "radio-ndemli-ndemli",
+      "name": "Radio Ndemli",
+      "city": {
+        "id": "ndemli",
+        "name": "Ndemli",
+        "region": {
+          "id": "west",
+          "name": "Ouest",
+          "country": "CM"
+        }
+      }
+    }
+  ]
+}
