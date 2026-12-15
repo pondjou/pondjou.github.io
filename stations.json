@@ -602,8 +602,8 @@
     {
   "id": "radio-yemba-dschang",
   "name": "Radio Yemba",
-  "logoUrl": "https://ton-adresse/radio-yemba.jpg",
-  "streamUrl": "https://stream.rds.radio/audio/rds.stream_aac/playlist.m3u8",
+  "logoUrl": "https://github.com/pondjou/pondjou.github.io/blob/main/radio-yemba.jpg",
+  "streamUrl": "https://icecast.unitedradio.it/r101_mp3",
   "city": {
     "id": "dschang",
     "name": "Dschang",
