@@ -611,6 +611,9 @@
           "country": "CM"
         }
       }
+	  ,
+      "streamUrl": "https://stream.rds.radio/audio/rds.stream_aac/playlist.m3u8",
+      "isDemo": true
     },
     {
       "id": "radio-ngiemboon-mbouda",
