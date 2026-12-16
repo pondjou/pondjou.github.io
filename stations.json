@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 1,
   "stations": [
     {
       "id": "radio-aghem-wum",
@@ -12,16 +12,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Wum",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-weh-weh",
@@ -34,16 +25,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Weh",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-isu-wum",
@@ -56,16 +38,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Wum",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-fungom-zhoa",
@@ -78,16 +51,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Zhoa",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-oso-wum",
@@ -100,16 +64,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Wum",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-zhoa-zhoa",
@@ -122,16 +77,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Zhoa",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-kom-fundong",
@@ -144,16 +90,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Fundong",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-bum-fonfuka",
@@ -166,16 +103,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Fonfuka",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-babanki-babanki",
@@ -188,16 +116,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Babanki",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-oku-elak-oku",
@@ -210,16 +129,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Elak-Oku",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-mmen-mmen",
@@ -232,16 +142,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Mmen",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-kuk-kuk",
@@ -254,16 +155,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Kuk",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-kung-kung",
@@ -276,16 +168,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Kung",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-lamnso-kumbo",
@@ -298,16 +181,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Kumbo",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-bamunka-ndop",
@@ -320,16 +194,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Ndop",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-kenswei-nsei-ndu",
@@ -342,16 +207,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Ndu",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-vengo-vengo",
@@ -364,16 +220,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Vengo",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-wushi-wushi",
@@ -386,16 +233,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Wushi",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-laimbue-laimbue",
@@ -408,16 +246,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Laimbue",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-bafut-bafut",
@@ -430,16 +259,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Bafut",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-mankon-bamenda",
@@ -452,16 +272,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Bamenda",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-awing-awing",
@@ -474,16 +285,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Awing",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-pinyin-pinyin",
@@ -496,16 +298,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Pinyin",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-bambili-bambili",
@@ -518,16 +311,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Bambili",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-bambui-bambui",
@@ -540,16 +324,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Bambui",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-mendankwe-nkwen-bamenda",
@@ -562,16 +337,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Bamenda",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-mundum-bamenda",
@@ -584,16 +350,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Bamenda",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-ngemba-bamenda",
@@ -606,16 +363,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Bamenda",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-limbum-nkambe",
@@ -628,16 +376,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Nkambe",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-mfumte-misaje",
@@ -650,16 +389,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Misaje",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-yamba-mbem",
@@ -672,16 +402,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Mbem",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-dzodinka-ndu",
@@ -694,16 +415,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Ndu",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-mbe-nkambe",
@@ -716,16 +428,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Nkambe",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-kwaja-nkambe",
@@ -738,16 +441,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Nkambe",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-ngwo-ngwo",
@@ -760,16 +454,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Ngwo",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-ngoshie-ngoshie",
@@ -782,16 +467,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Ngoshie",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-ngie-ngie",
@@ -804,16 +480,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Ngie",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-meta-mbengwi",
@@ -826,16 +493,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Mbengwi",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-mungaka-bali",
@@ -848,16 +506,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Bali",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-menka-menka",
@@ -870,16 +519,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Menka",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-busam-batibo",
@@ -892,16 +532,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Batibo",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-atong-widikum-menka",
@@ -914,16 +545,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Widikum-Menka",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-njen-batibo",
@@ -936,16 +558,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Batibo",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-ambele-widikum-menka",
@@ -958,16 +571,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Widikum-Menka",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-ghomala-bafoussam",
@@ -980,16 +584,7 @@
           "name": "Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Bafoussam",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-fe-fe-bafang",
@@ -1002,39 +597,23 @@
           "name": "Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Bafang",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
-    },
-    {
-      "id": "radio-yemba-dschang",
-      "name": "Radio Yemba",
-      "logoUrl": "https://example.com/logo.png",
-      "streamUrl": "https://icecast.unitedradio.it/r101_mp3",
-      "city": {
-        "id": "dschang",
-        "name": "Dschang",
-        "region": {
-          "id": "west",
-          "name": "Ouest",
-          "country": "CM"
-        }
-      },
-      "description": "Radio locale de Dschang",
-      "website": "https://example.com",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
       }
     },
+    {
+  "id": "radio-yemba-dschang",
+  "name": "Radio Yemba",
+  "logoUrl": "https://github.com/pondjou/pondjou.github.io/blob/main/radio-yemba.jpg",
+  "streamUrl": "https://icecast.unitedradio.it/r101_mp3",
+  "city": {
+    "id": "dschang",
+    "name": "Dschang",
+    "region": {
+      "id": "west",
+      "name": "Ouest",
+      "country": "CM"
+    }
+  }
+},
     {
       "id": "radio-ngiemboon-mbouda",
       "name": "Radio Ngiemboon",
@@ -1046,16 +625,7 @@
           "name": "Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Mbouda",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-ngomba-batie",
@@ -1068,16 +638,7 @@
           "name": "Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Batié",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-ngombale-babadjou",
@@ -1090,16 +651,7 @@
           "name": "Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Babadjou",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-ngwe-fongo-tongo",
@@ -1112,16 +664,7 @@
           "name": "Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Fongo-Tongo",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-nda-nda-bazou",
@@ -1134,16 +677,7 @@
           "name": "Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Bazou",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-kwa-bangangte",
@@ -1156,16 +690,7 @@
           "name": "Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Bangangté",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-mungaka-bafoussam",
@@ -1178,16 +703,7 @@
           "name": "Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Bafoussam",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-medumba-bangangte",
@@ -1200,16 +716,7 @@
           "name": "Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Bangangté",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-bamun-foumban",
@@ -1222,16 +729,7 @@
           "name": "Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Foumban",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-bamenyam-bamenyam",
@@ -1244,16 +742,7 @@
           "name": "Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Bamenyam",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-baba-baba",
@@ -1266,16 +755,7 @@
           "name": "Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Baba",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-bafanji-bafanji",
@@ -1288,16 +768,7 @@
           "name": "Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Bafanji",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-bamali-bamali",
@@ -1310,16 +781,7 @@
           "name": "Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Bamali",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-bambalang-bambalang",
@@ -1332,16 +794,7 @@
           "name": "Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Bambalang",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-bangolan-bangolan",
@@ -1354,16 +807,7 @@
           "name": "Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Bangolan",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-mmem-bafumen",
@@ -1376,16 +820,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Bafumen",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-akum-akum",
@@ -1398,16 +833,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Akum",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-bamukumbit-bamukumbit",
@@ -1420,16 +846,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Bamukumbit",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-beba-beba",
@@ -1442,16 +859,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Beba",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-mbo-nkambe",
@@ -1464,16 +872,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Nkambe",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-ndaktup-nkambe",
@@ -1486,16 +885,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Nkambe",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-ncha-nkambe",
@@ -1508,16 +898,7 @@
           "name": "Nord-Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Nkambe",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-mundani-mundani",
@@ -1530,16 +911,7 @@
           "name": "Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Mundani",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     },
     {
       "id": "radio-ndemli-ndemli",
@@ -1552,16 +924,7 @@
           "name": "Ouest",
           "country": "CM"
         }
-      },
-      "description": "Radio locale de Ndemli",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "social": {
-        "facebook": "https://facebook.com/example",
-        "youtube": "https://youtube.com/@example",
-        "instagram": "https://instagram.com/example"
-      },
-      "logoUrl": "https://example.com/logo.png"
+      }
     }
   ]
 }
