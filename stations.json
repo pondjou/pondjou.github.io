@@ -13,8 +13,8 @@
         }
       },
       "description": "Radio locale de Wum",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
+      "website": "https://campiole.com",
+      "streamUrl": "https://kisskiss.fluidstream.eu/KissKiss.mp3",
       "logoUrl": "https://example.com/logo.png"
     },
     {
@@ -29,8 +29,8 @@
         }
       },
       "description": "Radio locale de Weh",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
+      "website": "https://campiole.com",
+      "streamUrl": "https://stream.rds.radio/audio/rds.stream_aac/playlist.m3u8",
       "logoUrl": "https://example.com/logo.png"
     },
     {
@@ -45,8 +45,8 @@
         }
       },
       "description": "Radio locale de Wum",
-      "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
+      "website": "https://campiole.com",
+      "streamUrl": "https://icecast.unitedradio.it/Radio105.mp3",
       "logoUrl": "https://example.com/logo.png"
     },
     {
@@ -62,7 +62,7 @@
       },
       "description": "Radio locale de Zhoa",
       "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
+      "streamUrl": "https://az11.yesstreaming.net:8190/radio-yemba.mp3",
       "logoUrl": "https://example.com/logo.png"
     },
     {
@@ -749,7 +749,7 @@
         }
       },
       "description": "Radio locale de Dschang",
-      "website": "https://example.com",
+      "website": "https://campiole.com",
 	  "streamUrl": "https://icecast.unitedradio.it/r101_mp3",
 	  "logoUrl": "https://example.com/logo.png"
     },
