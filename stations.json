@@ -604,6 +604,7 @@
   "name": "Radio Yemba",
   "logoUrl": "https://github.com/pondjou/pondjou.github.io/blob/main/radio-yemba.jpg",
   "streamUrl": "https://icecast.unitedradio.it/r101_mp3",
+  "isActive": false,
   "city": {
     "id": "dschang",
     "name": "Dschang",
