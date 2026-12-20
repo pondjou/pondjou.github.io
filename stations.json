@@ -15,7 +15,7 @@
       "description": "Radio locale de Wum",
       "website": "https://campiole.com",
       "streamUrl": "https://kisskiss.fluidstream.eu/KissKiss.mp3",
-      "logoUrl": "https://drive.google.com/uc?export=download&id=1apyw7fBms3wBrry7MmAW5DeBSlc1Za9B"
+      "logoUrl": "https://example.com/logo.png"
     },
     {
       "id": "radio-weh-weh",
@@ -62,7 +62,7 @@
       },
       "description": "Radio locale de Zhoa",
       "website": "https://example.com",
-      "streamUrl": "https://az11.yesstreaming.net:8190/radio-yemba.mp3",
+      "streamUrl": "https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/WjpMtPyNjHwj/playlist_audio.m3u8",
       "logoUrl": "https://example.com/logo.png"
     },
     {
@@ -78,7 +78,7 @@
       },
       "description": "Radio locale de Wum",
       "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
+      "streamUrl": "https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiodeejay/radiodeejay/master_ma.m3u8",
       "logoUrl": "https://example.com/logo.png"
     },
     {
@@ -751,7 +751,7 @@
       "description": "Radio locale de Dschang",
       "website": "https://campiole.com",
 	  "streamUrl": "https://icecast.unitedradio.it/r101_mp3",
-	  "logoUrl": "https://example.com/logo.png"
+	  "logoUrl": "https://drive.google.com/uc?export=download&id=1apyw7fBms3wBrry7MmAW5DeBSlc1Za9B"
     },
     {
       "id": "radio-ngiemboon-mbouda",
@@ -846,8 +846,8 @@
       },
       "description": "Radio locale de Bangangté",
       "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "logoUrl": "https://example.com/logo.png"
+      "streamUrl": "https://az11.yesstreaming.net:8190/radio-yemba.mp3",
+      "logoUrl": "https://drive.google.com/uc?export=download&id=1gyfOVUF1CKwngWsSWogTzAdUYlwW9-tG"
     },
     {
       "id": "radio-mungaka-bafoussam",
