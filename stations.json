@@ -846,8 +846,8 @@
       },
       "description": "Radio locale de Bangangté",
       "website": "https://example.com",
-      "streamUrl": "https://az11.yesstreaming.net:8190/radio-yemba.mp3",
-      "logoUrl": "https://drive.google.com/uc?export=download&id=1Ac7SpNvYR9aa3_CuAkLlWPIncemPHzNa"
+      "streamUrl": "https://example.com/stream",
+      "logoUrl": "https://example.com/logo.png"
     },
     {
       "id": "radio-mungaka-bafoussam",
@@ -878,8 +878,8 @@
       },
       "description": "Radio locale de Bangangté",
       "website": "https://example.com",
-      "streamUrl": "https://example.com/stream",
-      "logoUrl": "https://example.com/logo.png"
+      "streamUrl": "https://az11.yesstreaming.net:8190/radio-yemba.mp3",
+      "logoUrl": "https://drive.google.com/uc?export=download&id=1Ac7SpNvYR9aa3_CuAkLlWPIncemPHzNa"
     },
     {
       "id": "radio-bamun-foumban",
