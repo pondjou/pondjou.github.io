@@ -1,6 +1,22 @@
 {
   "version": 1,
   "stations": [
+	  {
+      "id": "radio-grassfields",
+      "name": "Gassfields Radio",
+      "city": {
+        "id": "fussap",
+        "name": "Fussap",
+        "region": {
+          "id": "west",
+          "name": "Ouest"
+        }
+      },
+      "description": "Radio Grassfields",
+      "website": "https://bamipower.org",
+      "streamUrl": "https://virtualbox.taildd140d.ts.net/radio.mp3",
+      "logoUrl": "https://drive.google.com/uc?export=download&id=1apyw7fBms3wBrry7MmAW5DeBSlc1Za9B"
+    },
     {
       "id": "radio-aghem-wum",
       "name": "Radio Aghem",
